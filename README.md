@@ -1,3 +1,4 @@
+> **Note:** This is a fork of [Cookiiieee/WSelector](https://github.com).
 
 # WSelector
 
